@@ -1,0 +1,4 @@
+interface:
+  display_name: "Algoritmika Course Solver"
+  short_description: "Work through Algoritmika in the browser"
+  default_prompt: "Use $algoritmika-solver-skill to complete the requested Algoritmika module through computer use."
