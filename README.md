@@ -4,21 +4,29 @@ Agent skill for working through [Algoritmika courses](https://learn.algoritmika.
 
 ## Quick Start
 
-```sh
-git clone https://github.com/tonvarex/algoritmika-solver-skill.git
-```
+1. Run this command in a terminal with Node.js 22.20 or later. Select your agent if prompted.
 
-Copy the entire [`skill`](skill/) folder into your agent's skills directory and name it `algoritmika-solver-skill`. Open Algoritmika, sign in, and ask your agent something like:
+   ```sh
+   npx skills add tonvarex/algoritmika-solver-skill -g
+   ```
 
-- “Check my progress in Module 2.”
-- “Explain how to solve the current exercise.”
-- “Complete and submit the exercises in this lesson.”
+2. Open [Algoritmika](https://learn.algoritmika.su/course) and sign in.
+3. Try one of these prompts in your agent.
+
+   - “Check my progress in Module 2.”
+   - “Explain how to solve the current exercise.”
+   - “Complete and submit the exercises in this lesson.”
 
 ## Быстрый старт
 
-1. Склонируйте репозиторий командой из раздела [Quick Start](#quick-start).
-2. Скопируйте папку [`skill`](skill/) целиком в каталог скиллов вашего агента и переименуйте её в `algoritmika-solver-skill`.
-3. Откройте [Алгоритмику](https://learn.algoritmika.su/course) и войдите в аккаунт. Попросите агента проверить прогресс, объяснить решение или выполнить задания нужного урока.
+1. Выполните команду в терминале с Node.js 22.20 или новее. Если установщик спросит, выберите своего агента.
+
+   ```sh
+   npx skills add tonvarex/algoritmika-solver-skill -g
+   ```
+
+2. Откройте [Алгоритмику](https://learn.algoritmika.su/course) и войдите в аккаунт.
+3. Попросите агента проверить прогресс по модулю, объяснить текущее задание или выполнить и отправить задания выбранного урока.
 
 ## Features
 
