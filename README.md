@@ -10,9 +10,15 @@ git clone https://github.com/tonvarex/algoritmika-solver-skill.git
 
 Copy the entire [`skill`](skill/) folder into your agent's skills directory and name it `algoritmika-solver-skill`. Open Algoritmika, sign in, and ask your agent something like:
 
-- “Проверь мой прогресс по модулю 2.”
-- “Объясни, как решить текущее задание.”
-- “Выполни и отправь задания из этого урока.”
+- “Check my progress in Module 2.”
+- “Explain how to solve the current exercise.”
+- “Complete and submit the exercises in this lesson.”
+
+## Быстрый старт
+
+1. Склонируйте репозиторий командой из раздела [Quick Start](#quick-start).
+2. Скопируйте папку [`skill`](skill/) целиком в каталог скиллов вашего агента и переименуйте её в `algoritmika-solver-skill`.
+3. Откройте [Алгоритмику](https://learn.algoritmika.su/course) и войдите в аккаунт. Попросите агента проверить прогресс, объяснить решение или выполнить задания нужного урока.
 
 ## Features
 

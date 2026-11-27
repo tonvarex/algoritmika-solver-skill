@@ -7,6 +7,14 @@ description: Work through Algoritmika course modules, lessons, and exercises at 
 
 Use the visible course interface at `https://learn.algoritmika.su/course`. Treat the user's requested module, lesson, or exercise as the scope. For help-only requests, explain the solution or coach the learner. Enter and submit solutions when the request authorizes completing exercises on the user's behalf.
 
+## Быстрый старт
+
+Откройте [Алгоритмику](https://learn.algoritmika.su/course), войдите в аккаунт и укажите агенту нужный модуль, урок или задание. Примеры запросов приведены ниже.
+
+- “Check my progress in Module 2.”
+- “Explain how to solve the current exercise.”
+- “Complete and submit the exercises in this lesson.”
+
 ## Connect to the course
 
 1. Inspect the computer-use inventory for an existing Algoritmika tab. Reuse the signed-in tab if available. Otherwise open the course URL in the requested browser or an available browser.
